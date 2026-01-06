@@ -1,0 +1,5 @@
+# created by virtualenv automatically
+.venv/Lib
+data/google/credentials.json
+data/google/token.json
+.env

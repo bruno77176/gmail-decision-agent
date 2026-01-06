@@ -1,0 +1,38 @@
+[
+  {
+    "id": "m1",
+    "from_name": "Paul",
+    "from_email": "paul@example.com",
+    "subject": "Projet X — besoin de ton avis",
+    "date": "2026-01-05T18:10:00+01:00",
+    "snippet": "Salut Bruno, tu peux valider l'approche pour la partie auth Entra ID ?",
+    "body": "Salut Bruno,\n\nOn hésite entre utiliser App Service Authentication (EasyAuth) ou gérer le flow directement côté FastAPI. Tu peux valider la meilleure approche et les impacts ?\n\nMerci,\nPaul"
+  },
+  {
+    "id": "m2",
+    "from_name": "Westwing",
+    "from_email": "newsletter@westwing.com",
+    "subject": "🔥 Promotions limitées 24h",
+    "date": "2026-01-06T08:15:00+01:00",
+    "snippet": "Jusqu’à -40% aujourd’hui seulement…",
+    "body": "Offres spéciales sur une sélection de produits."
+  },
+  {
+    "id": "m3",
+    "from_name": "Accenture Staffing",
+    "from_email": "staffing@example.com",
+    "subject": "Disponibilités Q1 — merci de confirmer",
+    "date": "2026-01-06T09:02:00+01:00",
+    "snippet": "Peux-tu confirmer tes disponibilités pour la semaine du 20 janvier ?",
+    "body": "Bonjour,\n\nNous avons besoin de tes disponibilités (20–24 janvier) pour finaliser le staffing.\n\nMerci."
+  },
+  {
+    "id": "m4",
+    "from_name": "GitLab",
+    "from_email": "noreply@gitlab.com",
+    "subject": "Pipeline failed: course-summarizer-api",
+    "date": "2026-01-06T10:11:00+01:00",
+    "snippet": "Job deploy failed on main",
+    "body": "The deploy job failed. Error: permission denied while accessing resource group."
+  }
+]
